@@ -37,5 +37,5 @@ pkgs at: https://repo.continuum.io/pkgs/
 cloud pkgs at: https://conda.anaconda.org/{name}/{arch}/
 
 - `path`: base store path of packages
-- `thread_num`: number of working threads. Default: 16
+- `thread_num`: number of working threads. **Must be greater than number of upstream + 1! Otherwise deadlock may occur** Default: 16
 - `k`: `v` that starts with `https://`: Sync a repo at URL `v` to `{path}/{k}`. Example: `cloud/soumith/osx-64: https://conda.anaconda.org/soumith/osx-64/`
