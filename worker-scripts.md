@@ -29,3 +29,13 @@ Sync from AWS S3 storage.
 Sync from PyPI.
 - `path`: store path of packages
 - `master`: upstream. e.g. `https://pypi.python.org/`
+
+## anaconda.py
+Sync from anaconda upstream.
+
+pkgs at: https://repo.continuum.io/pkgs/
+cloud pkgs at: https://conda.anaconda.org/{name}/{arch}/
+
+- `path`: base store path of packages
+- `thread_num`: number of working threads. Default: 16
+- `k`: `v` that starts with `https://`: Sync a repo at URL `v` to `{path}/{k}`. Example: `cloud/soumith/osx-64: https://conda.anaconda.org/soumith/osx-64/`
